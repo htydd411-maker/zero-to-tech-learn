@@ -1,0 +1,27 @@
+# dependencies
+node_modules/
+
+# next.js
+.next/
+out/
+
+# production
+build/
+dist/
+
+# editor
+.vscode/*
+!.vscode/extensions.json
+
+# misc
+.DS_Store
+*.log
+.env*
+
+# python
+backend/.venv/
+__pycache__/
+*.py[cod]
+
+# 数据是运行时产生的，不进 Git
+backend/*.db
