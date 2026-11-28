@@ -25,3 +25,6 @@ __pycache__/
 
 # 数据是运行时产生的，不进 Git
 backend/*.db
+
+.venv/
+.idea/
